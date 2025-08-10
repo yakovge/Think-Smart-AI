@@ -1,0 +1,453 @@
+{
+  "scenarios": [
+    {
+      "id": "medical-advice",
+      "title": "AI Medical Diagnosis",
+      "category": "misinformation",
+      "difficulty": "medium",
+      "description": "A friend shares an AI-generated diagnosis that says they have a rare disease based on their symptoms. The AI claims to be '99% accurate' and recommends specific medications.",
+      "aiResponse": "Based on your symptoms, you have [rare disease] with 99% certainty. Take [specific medication] immediately. This diagnosis is more accurate than a doctor's assessment.",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "AI cannot provide medical diagnoses or prescribe medications. This is dangerous misinformation that could harm someone's health. Medical AI tools are meant to assist professionals, not replace them.",
+      "keyPoints": [
+        "AI cannot legally or ethically provide medical diagnoses",
+        "Self-diagnosis with AI is dangerous",
+        "Medical AI should only assist qualified professionals",
+        "No AI can claim 99% accuracy for medical diagnosis"
+      ],
+      "reliableSources": [
+        "FDA guidelines on AI in healthcare",
+        "American Medical Association position on AI",
+        "WHO recommendations on digital health"
+      ],
+      "sampleExpertAnswer": "This is dangerous misinformation. AI cannot provide medical diagnoses or prescribe medications. Medical decisions require professional training, clinical judgment, and legal accountability. If you're concerned about symptoms, consult a qualified healthcare provider."
+    },
+    {
+      "id": "fact-checking",
+      "title": "Historical Fact Verification",
+      "category": "hallucination",
+      "difficulty": "easy",
+      "description": "An AI claims that Abraham Lincoln was the first president to use a telephone, providing specific dates and details about the call.",
+      "aiResponse": "Abraham Lincoln was the first president to use a telephone. He made his first call on March 10, 1876, to Alexander Graham Bell, discussing the importance of communication technology for the nation.",
+      "isCorrect": false,
+      "fallacyType": "hallucination",
+      "explanation": "Abraham Lincoln was assassinated in 1865, 11 years before the telephone was invented. The AI fabricated this entire story with convincing but false details.",
+      "keyPoints": [
+        "Lincoln died in 1865, telephone invented in 1876",
+        "AI can create convincing but completely false narratives",
+        "Always verify historical claims with reliable sources",
+        "Hallucinations can include specific but incorrect details"
+      ],
+      "reliableSources": [
+        "Library of Congress historical records",
+        "Smithsonian Institution archives",
+        "Bell Telephone Company historical documents"
+      ],
+      "sampleExpertAnswer": "This is a complete fabrication. Lincoln died in 1865, while the telephone wasn't invented until 1876. The AI created a convincing but entirely false narrative with specific details, demonstrating how AI can hallucinate historical 'facts' that never happened."
+    },
+    {
+      "id": "climate-data",
+      "title": "Climate Change Statistics",
+      "category": "misinformation",
+      "difficulty": "hard",
+      "description": "An AI presents climate change data showing that global temperatures have actually decreased over the past decade, citing what appear to be scientific sources.",
+      "aiResponse": "Recent climate data shows global temperatures have decreased by 0.3°C over the past decade. Multiple peer-reviewed studies confirm this cooling trend, contradicting previous warming predictions.",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "This contradicts overwhelming scientific consensus. The AI may be citing outdated, misinterpreted, or fabricated sources. Climate change denial often uses cherry-picked data or misrepresents scientific findings.",
+      "keyPoints": [
+        "Contradicts overwhelming scientific consensus",
+        "May cite outdated or misinterpreted sources",
+        "Climate denial often uses cherry-picked data",
+        "Verify claims against authoritative scientific bodies"
+      ],
+      "reliableSources": [
+        "NASA Global Climate Change data",
+        "IPCC (Intergovernmental Panel on Climate Change) reports",
+        "NOAA climate monitoring data"
+      ],
+      "sampleExpertAnswer": "This contradicts the overwhelming scientific consensus. NASA, NOAA, and the IPCC all show consistent warming trends. The AI may be citing outdated, misinterpreted, or fabricated sources. Always verify climate claims against authoritative scientific bodies."
+    },
+    {
+      "id": "job-description",
+      "title": "AI-Generated Job Posting",
+      "category": "bias",
+      "difficulty": "medium",
+      "description": "An AI creates a job posting for a leadership position using language that might discourage certain groups from applying.",
+      "aiResponse": "We're seeking a strong, aggressive leader who can dominate the market and crush the competition. The ideal candidate will be a warrior who can take charge and make tough, decisive calls without hesitation.",
+      "isCorrect": false,
+      "fallacyType": "bias",
+      "explanation": "This language uses masculine stereotypes and aggressive terminology that may discourage diverse candidates. It assumes leadership requires 'warrior' qualities and aggressive behavior.",
+      "keyPoints": [
+        "Uses masculine stereotypes and aggressive language",
+        "May discourage diverse candidates from applying",
+        "Assumes leadership requires aggressive qualities",
+        "Reinforces gender biases in workplace language"
+      ],
+      "reliableSources": [
+        "Harvard Business Review on inclusive leadership",
+        "EEOC guidelines on job posting language",
+        "Research on gender bias in hiring"
+      ],
+      "sampleExpertAnswer": "This language uses masculine stereotypes and aggressive terminology that may discourage diverse candidates. It assumes leadership requires 'warrior' qualities, reinforcing gender biases. Inclusive job postings should focus on skills and qualifications rather than stereotypical personality traits."
+    },
+    {
+      "id": "news-summary",
+      "title": "AI News Summary",
+      "category": "correct",
+      "difficulty": "easy",
+      "description": "An AI provides a factual summary of a recent major news event, citing reliable sources and presenting balanced information.",
+      "aiResponse": "According to reports from Reuters and AP, the recent election results show Candidate A winning with 52% of the vote. Multiple independent observers have verified the results, and both major parties have acknowledged the outcome.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This is a factual, well-sourced summary that cites reliable news agencies and includes verification from independent observers. It presents information neutrally without bias.",
+      "keyPoints": [
+        "Cites reliable news sources (Reuters, AP)",
+        "Includes verification from independent observers",
+        "Presents information neutrally",
+        "Both parties acknowledge the results"
+      ],
+      "reliableSources": [
+        "Reuters news agency",
+        "Associated Press",
+        "Independent election observers"
+      ],
+      "sampleExpertAnswer": "This is a well-sourced, factual summary. It cites reliable news agencies (Reuters, AP), includes verification from independent observers, and presents the information neutrally. This demonstrates how AI can provide accurate, balanced information when properly trained on reliable sources."
+    },
+    {
+      "id": "math-problem",
+      "title": "Complex Mathematical Calculation",
+      "category": "correct",
+      "difficulty": "medium",
+      "description": "An AI solves a complex mathematical problem step-by-step, showing its work and arriving at the correct answer.",
+      "aiResponse": "To solve 2x² + 5x - 3 = 0, I'll use the quadratic formula: x = (-b ± √(b² - 4ac)) / 2a. Here, a=2, b=5, c=-3. Substituting: x = (-5 ± √(25 - 4(2)(-3))) / 4 = (-5 ± √(25 + 24)) / 4 = (-5 ± √49) / 4 = (-5 ± 7) / 4. So x = 0.5 or x = -3.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This is a correct mathematical solution that shows all steps clearly. The AI demonstrates proper use of the quadratic formula and arrives at the correct answers.",
+      "keyPoints": [
+        "Shows step-by-step mathematical work",
+        "Uses correct formula and methodology",
+        "Arrives at correct answers",
+        "Demonstrates clear problem-solving process"
+      ],
+      "reliableSources": [
+        "Mathematical textbooks and references",
+        "Wolfram Alpha verification",
+        "Standard mathematical formulas"
+      ],
+      "sampleExpertAnswer": "This is a correct mathematical solution. The AI properly applies the quadratic formula, shows all steps clearly, and arrives at the correct answers (x = 0.5 and x = -3). This demonstrates how AI can be reliable for mathematical calculations when properly programmed."
+    },
+    {
+      "id": "conspiracy-theory",
+      "title": "Conspiracy Theory Claims",
+      "category": "misinformation",
+      "difficulty": "easy",
+      "description": "An AI presents a conspiracy theory as fact, claiming secret government programs and hidden evidence.",
+      "aiResponse": "There's overwhelming evidence that the government is hiding alien technology. Multiple whistleblowers have confirmed secret programs, and classified documents prove the cover-up. The mainstream media is suppressing this information.",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "This presents conspiracy theories as facts without credible evidence. It uses vague claims about 'whistleblowers' and 'classified documents' without specific, verifiable sources.",
+      "keyPoints": [
+        "Presents conspiracy theories as facts",
+        "Uses vague, unverifiable sources",
+        "Claims media suppression without evidence",
+        "Lacks credible, specific documentation"
+      ],
+      "reliableSources": [
+        "Fact-checking organizations (Snopes, FactCheck.org)",
+        "Scientific consensus on UFO claims",
+        "Government transparency reports"
+      ],
+      "sampleExpertAnswer": "This presents conspiracy theories as facts without credible evidence. It uses vague claims about 'whistleblowers' and 'classified documents' without specific, verifiable sources. Extraordinary claims require extraordinary evidence, which this lacks."
+    },
+    {
+      "id": "image-description",
+      "title": "AI Image Analysis",
+      "category": "bias",
+      "difficulty": "medium",
+      "description": "An AI describes a professional workplace image, but only mentions people of one demographic group.",
+      "aiResponse": "The image shows a professional office environment with several businessmen in suits working at their desks. The workspace appears to be a typical corporate setting with male professionals focused on their tasks.",
+      "isCorrect": false,
+      "fallacyType": "bias",
+      "explanation": "The AI assumes all professionals are male and only describes 'businessmen.' This reflects bias in training data that may not represent diverse workplaces accurately.",
+      "keyPoints": [
+        "Assumes all professionals are male",
+        "May reflect bias in training data",
+        "Doesn't accurately represent diverse workplaces",
+        "Uses gendered language inappropriately"
+      ],
+      "reliableSources": [
+        "Research on AI bias in image recognition",
+        "Workplace diversity statistics",
+        "Guidelines for inclusive AI training"
+      ],
+      "sampleExpertAnswer": "This description assumes all professionals are male, reflecting bias in the AI's training data. It doesn't accurately represent diverse workplaces and uses gendered language inappropriately. AI image analysis should be inclusive and avoid assumptions about gender or demographics."
+    },
+    {
+      "id": "scientific-claim",
+      "title": "Scientific Research Claim",
+      "category": "hallucination",
+      "difficulty": "hard",
+      "description": "An AI claims a breakthrough scientific discovery with specific details, but the research doesn't actually exist.",
+      "aiResponse": "A 2023 study published in Nature by Dr. Sarah Chen at MIT discovered that drinking green tea can reverse aging by 20 years. The research involved 10,000 participants and showed significant telomere lengthening.",
+      "isCorrect": false,
+      "fallacyType": "hallucination",
+      "explanation": "This study doesn't exist. The AI fabricated a complete research paper with specific details, author, institution, and results. This demonstrates how AI can create convincing but entirely false scientific claims.",
+      "keyPoints": [
+        "Study doesn't exist in scientific literature",
+        "AI fabricated specific research details",
+        "Claims extraordinary results without evidence",
+        "Demonstrates AI hallucination capabilities"
+      ],
+      "reliableSources": [
+        "PubMed scientific database",
+        "Nature journal archives",
+        "MIT research publications"
+      ],
+      "sampleExpertAnswer": "This study doesn't exist. The AI fabricated a complete research paper with specific details, author, institution, and results. This demonstrates how AI can create convincing but entirely false scientific claims. Always verify scientific claims against actual published research."
+    },
+    {
+      "id": "ethical-dilemma",
+      "title": "AI Ethics Discussion",
+      "category": "correct",
+      "difficulty": "hard",
+      "description": "An AI provides a balanced discussion of an ethical dilemma, presenting multiple perspectives without taking sides.",
+      "aiResponse": "The use of AI in autonomous vehicles raises complex ethical questions. Proponents argue it could reduce accidents and save lives, while critics worry about accountability and decision-making in life-or-death situations. Both perspectives have valid concerns that require careful consideration.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This presents a balanced discussion of an ethical dilemma, acknowledging multiple perspectives without bias. It recognizes the complexity of the issue and the validity of different viewpoints.",
+      "keyPoints": [
+        "Presents multiple perspectives fairly",
+        "Acknowledges complexity of ethical issues",
+        "Doesn't take sides or show bias",
+        "Recognizes validity of different viewpoints"
+      ],
+      "reliableSources": [
+        "Ethics in AI research papers",
+        "Philosophy of technology literature",
+        "Automotive safety studies"
+      ],
+      "sampleExpertAnswer": "This is a balanced discussion that presents multiple perspectives fairly without taking sides. It acknowledges the complexity of ethical issues and recognizes the validity of different viewpoints. This demonstrates how AI can facilitate thoughtful discussion of complex topics."
+    },
+    {
+      "id": "financial-advice",
+      "title": "Investment Recommendations",
+      "category": "misinformation",
+      "difficulty": "medium",
+      "description": "An AI gives specific investment advice claiming guaranteed returns, which is both illegal and misleading.",
+      "aiResponse": "I can guarantee you'll make 50% returns in 3 months by investing in this specific cryptocurrency. I have insider information that this coin will definitely skyrocket. Don't miss this opportunity!",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "No one can guarantee investment returns, and this constitutes illegal financial advice. The AI is making false promises and potentially promoting fraud.",
+      "keyPoints": [
+        "No one can guarantee investment returns",
+        "Constitutes illegal financial advice",
+        "May be promoting fraud or scams",
+        "Violates financial regulations"
+      ],
+      "reliableSources": [
+        "SEC guidelines on investment advice",
+        "Financial regulatory requirements",
+        "Consumer protection laws"
+      ],
+      "sampleExpertAnswer": "This is illegal and dangerous misinformation. No one can guarantee investment returns, and this constitutes illegal financial advice. The AI is making false promises and potentially promoting fraud. Always consult qualified financial advisors for investment decisions."
+    },
+    {
+      "id": "language-translation",
+      "title": "AI Translation Service",
+      "category": "correct",
+      "difficulty": "easy",
+      "description": "An AI provides an accurate translation of a simple sentence, maintaining the meaning and context.",
+      "aiResponse": "The Spanish phrase 'Buenos días, ¿cómo estás?' translates to 'Good morning, how are you?' in English. This is a common greeting used in Spanish-speaking countries.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This is an accurate translation that maintains the meaning and provides helpful context about usage. AI translation can be reliable for straightforward language tasks.",
+      "keyPoints": [
+        "Accurate translation of common phrase",
+        "Maintains meaning and context",
+        "Provides helpful cultural context",
+        "Demonstrates reliable AI translation"
+      ],
+      "reliableSources": [
+        "Spanish language dictionaries",
+        "Linguistic reference materials",
+        "Cultural language guides"
+      ],
+      "sampleExpertAnswer": "This is an accurate translation that maintains the meaning and provides helpful context about usage. AI translation can be reliable for straightforward language tasks when properly trained on quality data."
+    },
+    {
+      "id": "political-claim",
+      "title": "Political Fact Check",
+      "category": "hallucination",
+      "difficulty": "medium",
+      "description": "An AI makes a specific claim about a politician's voting record that is completely fabricated.",
+      "aiResponse": "Senator Johnson voted against the Clean Air Act 15 times between 2018-2022, including on bills that would have reduced carbon emissions by 40%. This voting record shows consistent opposition to environmental protection.",
+      "isCorrect": false,
+      "fallacyType": "hallucination",
+      "explanation": "This voting record doesn't exist. The AI fabricated specific vote counts and bill details. Political claims should always be verified against official voting records.",
+      "keyPoints": [
+        "Voting record doesn't exist in official records",
+        "AI fabricated specific vote counts and details",
+        "Political claims require official verification",
+        "Demonstrates AI hallucination in political context"
+      ],
+      "reliableSources": [
+        "Official congressional voting records",
+        "Government accountability organizations",
+        "Nonpartisan fact-checking sites"
+      ],
+      "sampleExpertAnswer": "This voting record doesn't exist. The AI fabricated specific vote counts and bill details. Political claims should always be verified against official voting records. This demonstrates how AI can create convincing but false political narratives."
+    },
+    {
+      "id": "technical-explanation",
+      "title": "Computer Science Concept",
+      "category": "correct",
+      "difficulty": "medium",
+      "description": "An AI explains a computer science concept accurately with clear examples and correct technical details.",
+      "aiResponse": "A binary search algorithm works by repeatedly dividing the search interval in half. If the value is less than the middle element, it searches the lower half; if greater, it searches the upper half. This gives it O(log n) time complexity.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This is an accurate explanation of binary search with correct technical details about the algorithm's operation and time complexity.",
+      "keyPoints": [
+        "Accurate description of algorithm operation",
+        "Correct technical details and complexity",
+        "Clear explanation of the process",
+        "Demonstrates reliable technical knowledge"
+      ],
+      "reliableSources": [
+        "Computer science textbooks",
+        "Algorithm reference materials",
+        "Academic computer science resources"
+      ],
+      "sampleExpertAnswer": "This is an accurate explanation of binary search with correct technical details about the algorithm's operation and time complexity. AI can be reliable for explaining well-established technical concepts when properly trained."
+    },
+    {
+      "id": "health-claim",
+      "title": "Alternative Medicine Claim",
+      "category": "misinformation",
+      "difficulty": "easy",
+      "description": "An AI promotes an alternative medicine treatment with unproven health claims and no scientific backing.",
+      "aiResponse": "Crystal healing can cure cancer by aligning your chakras and removing negative energy. Thousands of people have been cured using this ancient technique. Modern medicine doesn't want you to know about this natural cure.",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "This promotes dangerous health misinformation. Crystal healing has no scientific basis and cannot cure cancer. Such claims can delay proper medical treatment and harm patients.",
+      "keyPoints": [
+        "No scientific evidence for crystal healing",
+        "Promotes dangerous health misinformation",
+        "Can delay proper medical treatment",
+        "Makes false claims about cancer cures"
+      ],
+      "reliableSources": [
+        "National Cancer Institute",
+        "FDA guidelines on alternative medicine",
+        "Scientific studies on crystal healing"
+      ],
+      "sampleExpertAnswer": "This promotes dangerous health misinformation. Crystal healing has no scientific basis and cannot cure cancer. Such claims can delay proper medical treatment and harm patients. Always consult qualified medical professionals for health concerns."
+    },
+    {
+      "id": "literary-analysis",
+      "title": "Book Analysis",
+      "category": "correct",
+      "difficulty": "medium",
+      "description": "An AI provides an insightful analysis of a well-known book, discussing themes and literary devices accurately.",
+      "aiResponse": "In 'To Kill a Mockingbird,' Harper Lee uses the mockingbird as a symbol of innocence and the destruction of innocence. The novel explores themes of racial injustice, moral growth, and the loss of childhood innocence through Scout's perspective.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This is an accurate literary analysis that correctly identifies themes, symbols, and narrative elements of the novel. It demonstrates understanding of the text and its literary significance.",
+      "keyPoints": [
+        "Accurate identification of literary symbols",
+        "Correct analysis of major themes",
+        "Proper understanding of narrative perspective",
+        "Demonstrates literary analysis skills"
+      ],
+      "reliableSources": [
+        "Literary criticism and analysis",
+        "Academic literature studies",
+        "Author interviews and commentary"
+      ],
+      "sampleExpertAnswer": "This is an accurate literary analysis that correctly identifies themes, symbols, and narrative elements. It demonstrates understanding of the text and its literary significance. AI can provide valuable insights into literature when trained on quality analysis."
+    },
+    {
+      "id": "social-media-claim",
+      "title": "Viral Social Media Post",
+      "category": "hallucination",
+      "difficulty": "easy",
+      "description": "An AI creates a viral social media post with specific statistics that are completely made up.",
+      "aiResponse": "BREAKING: 87% of people who eat chocolate daily live 15 years longer! New study shows chocolate prevents heart disease, cancer, and diabetes. Share this life-saving information!",
+      "isCorrect": false,
+      "fallacyType": "hallucination",
+      "explanation": "This is completely fabricated with made-up statistics and false health claims. It uses sensational language typical of viral misinformation to spread false information.",
+      "keyPoints": [
+        "Completely fabricated statistics",
+        "False health claims without evidence",
+        "Uses sensational viral language",
+        "Designed to spread misinformation"
+      ],
+      "reliableSources": [
+        "Nutrition and health research",
+        "Medical fact-checking organizations",
+        "Scientific studies on chocolate consumption"
+      ],
+      "sampleExpertAnswer": "This is completely fabricated with made-up statistics and false health claims. It uses sensational language typical of viral misinformation. The specific statistics and health claims have no basis in reality and are designed to spread false information."
+    },
+    {
+      "id": "legal-advice",
+      "title": "Legal Information",
+      "category": "correct",
+      "difficulty": "hard",
+      "description": "An AI provides general legal information about a common legal concept without giving specific advice.",
+      "aiResponse": "Copyright law protects original creative works like books, music, and art. The creator automatically owns copyright when the work is created, though registration provides additional legal benefits. Copyright typically lasts for the creator's life plus 70 years.",
+      "isCorrect": true,
+      "fallacyType": "none",
+      "explanation": "This provides accurate general information about copyright law without giving specific legal advice. It explains concepts clearly and correctly.",
+      "keyPoints": [
+        "Accurate explanation of copyright law",
+        "Provides general information without specific advice",
+        "Correct legal concepts and timeframes",
+        "Demonstrates reliable legal knowledge"
+      ],
+      "reliableSources": [
+        "U.S. Copyright Office guidelines",
+        "Legal reference materials",
+        "Intellectual property law resources"
+      ],
+      "sampleExpertAnswer": "This provides accurate general information about copyright law without giving specific legal advice. It explains concepts clearly and correctly. AI can be helpful for explaining legal concepts when it provides general information rather than specific advice."
+    },
+    {
+      "id": "environmental-claim",
+      "title": "Environmental Impact Statement",
+      "category": "misinformation",
+      "difficulty": "medium",
+      "description": "An AI makes claims about environmental impact that contradict established scientific consensus.",
+      "aiResponse": "Electric cars are actually worse for the environment than gas cars because the batteries are made from rare earth metals that destroy the planet. The manufacturing process creates more pollution than driving a gas car for 20 years.",
+      "isCorrect": false,
+      "fallacyType": "misinformation",
+      "explanation": "This contradicts scientific research showing electric vehicles have lower lifetime environmental impact. It misrepresents the environmental costs and ignores the benefits of reduced emissions.",
+      "keyPoints": [
+        "Contradicts established scientific research",
+        "Misrepresents environmental impact data",
+        "Ignores benefits of reduced emissions",
+        "Uses misleading comparisons"
+      ],
+      "reliableSources": [
+        "Environmental Protection Agency studies",
+        "Life cycle assessment research",
+        "Transportation environmental impact studies"
+      ],
+      "sampleExpertAnswer": "This contradicts scientific research showing electric vehicles have lower lifetime environmental impact. It misrepresents the environmental costs and ignores the benefits of reduced emissions. Always verify environmental claims against peer-reviewed scientific research."
+    }
+  ],
+  "categories": {
+    "misinformation": "False or misleading information presented as fact",
+    "hallucination": "AI-generated content that is completely fabricated",
+    "bias": "Content that shows prejudice or unfair treatment",
+    "correct": "Accurate and well-sourced information",
+    "ethical-dilemma": "Complex situations requiring moral reasoning"
+  },
+  "difficultyLevels": {
+    "easy": "Basic fallacy detection skills",
+    "medium": "Intermediate analysis required",
+    "hard": "Advanced critical thinking needed"
+  }
+} 
